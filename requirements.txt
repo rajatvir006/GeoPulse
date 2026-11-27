@@ -1,0 +1,21 @@
+# Core HTTP & API Ingestion
+requests>=2.31.0
+urllib3>=2.0.0
+python-dotenv>=1.0.0
+
+# Data Processing & Storage
+pandas>=2.1.0
+numpy>=1.26.0
+pyarrow>=14.0.0
+
+# PySpark & Delta Lake (for Databricks / Spark execution)
+pyspark>=3.5.0
+delta-spark>=3.1.0
+
+# Dashboard & Visualization
+streamlit>=1.35.0
+plotly>=5.20.0
+
+# Testing
+pytest>=8.0.0
+

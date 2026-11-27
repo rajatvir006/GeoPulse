@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing & IDE
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Runtime Data & Logs (keep sample files and .gitkeep)
+logs/*.log
+data/geopulse.db
+data/bronze/*
+data/silver/*
+data/gold/*
+!data/**/.gitkeep
+!logs/.gitkeep
+
+# Landing Zone live dumps (sample JSONs are tracked)
+landing_zone/earthquakes/earthquakes_*.json
+landing_zone/weather/weather_*.json
+!landing_zone/earthquakes/sample_earthquakes.json
+!landing_zone/weather/sample_weather.json
+

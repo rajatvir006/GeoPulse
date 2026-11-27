@@ -1,0 +1,17 @@
+{
+  "validated_at_utc": "2026-11-27T12:29:24Z",
+  "total_input_records": 5,
+  "valid_record_count": 5,
+  "quarantined_record_count": 0,
+  "duplicate_ids_removed": 0,
+  "missing_weather_count": 0,
+  "weather_coverage_pct": 100.0,
+  "checks": {
+    "null_earthquake_id_failures": 0,
+    "invalid_latitude_failures": 0,
+    "invalid_longitude_failures": 0,
+    "invalid_magnitude_failures": 0,
+    "invalid_depth_failures": 0,
+    "invalid_weather_failures": 0
+  }
+}

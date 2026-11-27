@@ -1,0 +1,203 @@
+{
+  "source": "open-meteo",
+  "endpoint": "https://api.open-meteo.com/v1/forecast",
+  "ingested_at_utc": "2026-11-27T12:24:46Z",
+  "record_count": 5,
+  "records": [
+    {
+      "coord_key": "38.82,-122.76",
+      "requested_latitude": 38.82,
+      "requested_longitude": -122.76,
+      "fetched_at_utc": "2026-11-27T12:24:02Z",
+      "raw_response": {
+        "latitude": 38.783905,
+        "longitude": -122.74042,
+        "generationtime_ms": 0.3676414489746094,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 955.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "\u00b0C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "\u00b0",
+          "surface_pressure": "hPa",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "is_day": ""
+        },
+        "current": {
+          "time": "2026-11-27T12:15",
+          "interval": 900,
+          "temperature_2m": 12.5,
+          "relative_humidity_2m": 16,
+          "wind_speed_10m": 7.3,
+          "wind_direction_10m": 5,
+          "surface_pressure": 913.7,
+          "precipitation": 0.0,
+          "weather_code": 3,
+          "is_day": 0
+        }
+      }
+    },
+    {
+      "coord_key": "35.83,-117.67",
+      "requested_latitude": 35.83,
+      "requested_longitude": -117.67,
+      "fetched_at_utc": "2026-11-27T12:24:02Z",
+      "raw_response": {
+        "latitude": 35.82011,
+        "longitude": -117.6755,
+        "generationtime_ms": 3.0062198638916016,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 676.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "\u00b0C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "\u00b0",
+          "surface_pressure": "hPa",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "is_day": ""
+        },
+        "current": {
+          "time": "2026-11-27T12:15",
+          "interval": 900,
+          "temperature_2m": 3.8,
+          "relative_humidity_2m": 36,
+          "wind_speed_10m": 5.1,
+          "wind_direction_10m": 352,
+          "surface_pressure": 938.6,
+          "precipitation": 0.0,
+          "weather_code": 0,
+          "is_day": 0
+        }
+      }
+    },
+    {
+      "coord_key": "19.29,-155.41",
+      "requested_latitude": 19.29,
+      "requested_longitude": -155.41,
+      "fetched_at_utc": "2026-11-27T12:24:02Z",
+      "raw_response": {
+        "latitude": 19.29701,
+        "longitude": -155.40593,
+        "generationtime_ms": 3.6078691482543945,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 670.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "\u00b0C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "\u00b0",
+          "surface_pressure": "hPa",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "is_day": ""
+        },
+        "current": {
+          "time": "2026-11-27T12:15",
+          "interval": 900,
+          "temperature_2m": 14.7,
+          "relative_humidity_2m": 84,
+          "wind_speed_10m": 7.4,
+          "wind_direction_10m": 1,
+          "surface_pressure": 940.0,
+          "precipitation": 0.0,
+          "weather_code": 2,
+          "is_day": 0
+        }
+      }
+    },
+    {
+      "coord_key": "34.85,-116.4",
+      "requested_latitude": 34.85,
+      "requested_longitude": -116.4,
+      "fetched_at_utc": "2026-11-27T12:24:03Z",
+      "raw_response": {
+        "latitude": 34.85805,
+        "longitude": -116.40784,
+        "generationtime_ms": 5.25212287902832,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 845.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "\u00b0C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "\u00b0",
+          "surface_pressure": "hPa",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "is_day": ""
+        },
+        "current": {
+          "time": "2026-11-27T12:15",
+          "interval": 900,
+          "temperature_2m": 10.4,
+          "relative_humidity_2m": 29,
+          "wind_speed_10m": 11.9,
+          "wind_direction_10m": 345,
+          "surface_pressure": 922.3,
+          "precipitation": 0.0,
+          "weather_code": 0,
+          "is_day": 0
+        }
+      }
+    },
+    {
+      "coord_key": "35.31,-117.8",
+      "requested_latitude": 35.31,
+      "requested_longitude": -117.8,
+      "fetched_at_utc": "2026-11-27T12:24:03Z",
+      "raw_response": {
+        "latitude": 35.299786,
+        "longitude": -117.80405,
+        "generationtime_ms": 25.04432201385498,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 845.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "\u00b0C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "\u00b0",
+          "surface_pressure": "hPa",
+          "precipitation": "mm",
+          "weather_code": "wmo code",
+          "is_day": ""
+        },
+        "current": {
+          "time": "2026-11-27T12:15",
+          "interval": 900,
+          "temperature_2m": 10.0,
+          "relative_humidity_2m": 25,
+          "wind_speed_10m": 9.9,
+          "wind_direction_10m": 58,
+          "surface_pressure": 921.9,
+          "precipitation": 0.0,
+          "weather_code": 0,
+          "is_day": 0
+        }
+      }
+    }
+  ]
+}
