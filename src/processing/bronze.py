@@ -109,7 +109,7 @@ def ingest_bronze_earthquakes_spark(
     exploded = raw_df.select(
         F.explode("features").alias("feature"),
         F.col("metadata.generated").alias("feed_generated_ms"),
-        F.input_file_name().alias("source_file"),
+        F.col("_metadata.file_path").alias("source_file"),
     )
 
     bronze_df = exploded.select(
@@ -166,7 +166,7 @@ def ingest_bronze_weather_spark(
     raw_df = spark.read.option("multiLine", "true").json(landing_path)
     exploded = raw_df.select(
         F.explode("records").alias("rec"),
-        F.input_file_name().alias("source_file"),
+        F.col("_metadata.file_path").alias("source_file"),
     )
 
     bronze_df = exploded.select(
